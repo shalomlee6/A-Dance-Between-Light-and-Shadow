@@ -10,6 +10,7 @@
 | `shared/inspiration/` | קבצי השראה. השראה היא לא קאנון. |
 | `shared/characters/`, `worldbuilding/`, `themes/` | ריקות. בשלב הזה הכול נמצא בתנ"ך ולא פוצל. |
 | `book-1/` | ספר 1: כתב היד, תכנון, ביקורות, גרסאות. ראו `book-1/README.md`. |
+| `book-1-draft2/` | **כאן עובדים:** טיוטה 2 של ספר 1. ראו `book-1-draft2/README.md`. `book-1/` נשאר כמו שהוא. |
 | `book-2/`, `book-3/` | עדיין בלי כתב יד. |
 | `docs/` | `migration-inventory.md` (מה יוצא ומה לא), `project-file-map.md` (מיפוי מקורי). |
 | `assets/maps/` | טיוטות של מפת העולם והקוד שיצר אותן. |
